@@ -216,7 +216,7 @@ Changing `ADDR` during read mode selects a different memory location, and `DOUT`
 
 The waveform screenshot below demonstrates the SRAM read/write behavior.
 
-![SRAM Waveform](docs/waveform.png)
+![SRAM Waveform](waveform.png)
 
 ## 9. Simulation Log
 
