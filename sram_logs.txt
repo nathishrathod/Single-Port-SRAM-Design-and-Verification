@@ -1,0 +1,283 @@
+[2026-12-28 06:04:39 UTC] verilator --prefix Vsim --binary --build-jobs 0 '--build' '--trace-vcd' '--quiet-build' '-Wno-fatal' '--timescale' '1ns/1ns' design.sv testbench.sv  && obj_dir/Vsim  
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.044
+- Verilator: Built from 0.050 MB sources in 3 modules, into 0.136 MB in 9 C++ files needing 0.001 MB
+- Verilator: Walltime 11.371 s (elab=0.003, cvt=0.028, bld=11.314); cpu 0.046 s on 8 threads; alloced 31.289 MB
+
+========================================
+       SINGLE PORT SRAM TEST
+========================================
+
+--- TEST 1: RESET ---
+[POSEDGE] TIME=6000 | RESET | ADDR=0 DIN=00 DOUT=00
+[PASS] Reset output | Expected=00 Actual=00
+[POSEDGE] TIME=16000 | RESET | ADDR=0 DIN=00 DOUT=00
+
+--- INITIALIZE MEMORY ---
+[POSEDGE] TIME=26000 | READ  | ADDR=0 DIN=00 DOUT=00
+[POSEDGE] TIME=36000 | WRITE | ADDR=0 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=46000 | READ  | ADDR=0 DIN=00 DOUT=00
+[POSEDGE] TIME=56000 | WRITE | ADDR=1 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=66000 | READ  | ADDR=1 DIN=00 DOUT=00
+[POSEDGE] TIME=76000 | WRITE | ADDR=2 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=86000 | READ  | ADDR=2 DIN=00 DOUT=00
+[POSEDGE] TIME=96000 | WRITE | ADDR=3 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=106000 | READ  | ADDR=3 DIN=00 DOUT=00
+[POSEDGE] TIME=116000 | WRITE | ADDR=4 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=126000 | READ  | ADDR=4 DIN=00 DOUT=00
+[POSEDGE] TIME=136000 | WRITE | ADDR=5 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=146000 | READ  | ADDR=5 DIN=00 DOUT=00
+[POSEDGE] TIME=156000 | WRITE | ADDR=6 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=166000 | READ  | ADDR=6 DIN=00 DOUT=00
+[POSEDGE] TIME=176000 | WRITE | ADDR=7 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=186000 | READ  | ADDR=7 DIN=00 DOUT=00
+[POSEDGE] TIME=196000 | WRITE | ADDR=8 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=206000 | READ  | ADDR=8 DIN=00 DOUT=00
+[POSEDGE] TIME=216000 | WRITE | ADDR=9 DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=226000 | READ  | ADDR=9 DIN=00 DOUT=00
+[POSEDGE] TIME=236000 | WRITE | ADDR=a DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=246000 | READ  | ADDR=a DIN=00 DOUT=00
+[POSEDGE] TIME=256000 | WRITE | ADDR=b DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=266000 | READ  | ADDR=b DIN=00 DOUT=00
+[POSEDGE] TIME=276000 | WRITE | ADDR=c DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=286000 | READ  | ADDR=c DIN=00 DOUT=00
+[POSEDGE] TIME=296000 | WRITE | ADDR=d DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=306000 | READ  | ADDR=d DIN=00 DOUT=00
+[POSEDGE] TIME=316000 | WRITE | ADDR=e DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+[POSEDGE] TIME=326000 | READ  | ADDR=e DIN=00 DOUT=00
+[POSEDGE] TIME=336000 | WRITE | ADDR=f DIN=00 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=00 Actual=00
+
+--- TEST 2: SINGLE WRITE AND READ ---
+[POSEDGE] TIME=346000 | READ  | ADDR=f DIN=00 DOUT=00
+[POSEDGE] TIME=356000 | WRITE | ADDR=2 DIN=a5 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=a5 Actual=a5
+[POSEDGE] TIME=366000 | READ  | ADDR=2 DIN=00 DOUT=a5
+[PASS] Memory read | Expected=a5 Actual=a5
+
+--- TEST 3: MULTIPLE WRITE AND READ ---
+[POSEDGE] TIME=376000 | READ  | ADDR=2 DIN=00 DOUT=a5
+[POSEDGE] TIME=386000 | WRITE | ADDR=0 DIN=11 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=11 Actual=11
+[POSEDGE] TIME=396000 | READ  | ADDR=0 DIN=00 DOUT=11
+[POSEDGE] TIME=406000 | WRITE | ADDR=1 DIN=22 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=22 Actual=22
+[POSEDGE] TIME=416000 | READ  | ADDR=1 DIN=00 DOUT=22
+[POSEDGE] TIME=426000 | WRITE | ADDR=3 DIN=44 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=44 Actual=44
+[POSEDGE] TIME=436000 | READ  | ADDR=3 DIN=00 DOUT=44
+[POSEDGE] TIME=446000 | WRITE | ADDR=4 DIN=55 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=55 Actual=55
+[POSEDGE] TIME=456000 | READ  | ADDR=4 DIN=00 DOUT=55
+[PASS] Memory read | Expected=11 Actual=11
+[POSEDGE] TIME=466000 | READ  | ADDR=0 DIN=00 DOUT=11
+[PASS] Memory read | Expected=22 Actual=22
+[POSEDGE] TIME=476000 | READ  | ADDR=1 DIN=00 DOUT=22
+[PASS] Memory read | Expected=44 Actual=44
+[POSEDGE] TIME=486000 | READ  | ADDR=3 DIN=00 DOUT=44
+[PASS] Memory read | Expected=55 Actual=55
+
+--- TEST 4: ADDRESS OVERWRITE ---
+[POSEDGE] TIME=496000 | READ  | ADDR=4 DIN=00 DOUT=55
+[POSEDGE] TIME=506000 | WRITE | ADDR=2 DIN=5a DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=5a Actual=5a
+[POSEDGE] TIME=516000 | READ  | ADDR=2 DIN=00 DOUT=5a
+[PASS] Memory read | Expected=5a Actual=5a
+
+--- TEST 5: DATA ISOLATION ---
+[POSEDGE] TIME=526000 | READ  | ADDR=2 DIN=00 DOUT=5a
+[POSEDGE] TIME=536000 | WRITE | ADDR=5 DIN=f0 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=f0 Actual=f0
+[POSEDGE] TIME=546000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=5a Actual=5a
+[POSEDGE] TIME=556000 | READ  | ADDR=2 DIN=00 DOUT=5a
+[PASS] Memory read | Expected=f0 Actual=f0
+
+--- TEST 6: RESET BLOCKS WRITE ---
+[POSEDGE] TIME=566000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[POSEDGE] TIME=576000 | RESET | ADDR=5 DIN=ff DOUT=00
+[PASS] Output disabled during reset | Expected=00 Actual=00
+[POSEDGE] TIME=586000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=f0 Actual=f0
+
+--- TEST 7: RANDOMIZED OPERATIONS ---
+
+[RANDOM READ] ADDR=4
+[POSEDGE] TIME=596000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=55 Actual=55
+
+[RANDOM READ] ADDR=4
+[POSEDGE] TIME=606000 | READ  | ADDR=4 DIN=00 DOUT=55
+[PASS] Memory read | Expected=55 Actual=55
+
+[RANDOM READ] ADDR=6
+[POSEDGE] TIME=616000 | READ  | ADDR=4 DIN=00 DOUT=55
+[PASS] Memory read | Expected=00 Actual=00
+
+[RANDOM WRITE] ADDR=3 DATA=e1
+[POSEDGE] TIME=626000 | READ  | ADDR=6 DIN=00 DOUT=00
+[POSEDGE] TIME=636000 | WRITE | ADDR=3 DIN=e1 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=e1 Actual=e1
+
+[RANDOM READ] ADDR=5
+[POSEDGE] TIME=646000 | READ  | ADDR=3 DIN=00 DOUT=e1
+[PASS] Memory read | Expected=f0 Actual=f0
+
+[RANDOM READ] ADDR=5
+[POSEDGE] TIME=656000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=f0 Actual=f0
+
+[RANDOM READ] ADDR=d
+[POSEDGE] TIME=666000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=00 Actual=00
+
+[RANDOM READ] ADDR=8
+[POSEDGE] TIME=676000 | READ  | ADDR=d DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+
+[RANDOM READ] ADDR=e
+[POSEDGE] TIME=686000 | READ  | ADDR=8 DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+
+[RANDOM READ] ADDR=e
+[POSEDGE] TIME=696000 | READ  | ADDR=e DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+
+[RANDOM READ] ADDR=3
+[POSEDGE] TIME=706000 | READ  | ADDR=e DIN=00 DOUT=00
+[PASS] Memory read | Expected=e1 Actual=e1
+
+[RANDOM READ] ADDR=2
+[POSEDGE] TIME=716000 | READ  | ADDR=3 DIN=00 DOUT=e1
+[PASS] Memory read | Expected=5a Actual=5a
+
+[RANDOM READ] ADDR=3
+[POSEDGE] TIME=726000 | READ  | ADDR=2 DIN=00 DOUT=5a
+[PASS] Memory read | Expected=e1 Actual=e1
+
+[RANDOM WRITE] ADDR=e DATA=d1
+[POSEDGE] TIME=736000 | READ  | ADDR=3 DIN=00 DOUT=e1
+[POSEDGE] TIME=746000 | WRITE | ADDR=e DIN=d1 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=d1 Actual=d1
+
+[RANDOM WRITE] ADDR=e DATA=6e
+[POSEDGE] TIME=756000 | READ  | ADDR=e DIN=00 DOUT=d1
+[POSEDGE] TIME=766000 | WRITE | ADDR=e DIN=6e DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=6e Actual=6e
+
+[RANDOM WRITE] ADDR=8 DATA=bb
+[POSEDGE] TIME=776000 | READ  | ADDR=e DIN=00 DOUT=6e
+[POSEDGE] TIME=786000 | WRITE | ADDR=8 DIN=bb DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=bb Actual=bb
+
+[RANDOM READ] ADDR=4
+[POSEDGE] TIME=796000 | READ  | ADDR=8 DIN=00 DOUT=bb
+[PASS] Memory read | Expected=55 Actual=55
+
+[RANDOM WRITE] ADDR=f DATA=e3
+[POSEDGE] TIME=806000 | READ  | ADDR=4 DIN=00 DOUT=55
+[POSEDGE] TIME=816000 | WRITE | ADDR=f DIN=e3 DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=e3 Actual=e3
+
+[RANDOM READ] ADDR=f
+[POSEDGE] TIME=826000 | READ  | ADDR=f DIN=00 DOUT=e3
+[PASS] Memory read | Expected=e3 Actual=e3
+
+[RANDOM WRITE] ADDR=3 DATA=9c
+[POSEDGE] TIME=836000 | READ  | ADDR=f DIN=00 DOUT=e3
+[POSEDGE] TIME=846000 | WRITE | ADDR=3 DIN=9c DOUT=00
+[PASS] Write output disabled | Expected=00 Actual=00
+[PASS] Write verification | Expected=9c Actual=9c
+
+--- TEST 8: FINAL MEMORY VERIFICATION ---
+[POSEDGE] TIME=856000 | READ  | ADDR=3 DIN=00 DOUT=9c
+[PASS] Memory read | Expected=11 Actual=11
+[POSEDGE] TIME=866000 | READ  | ADDR=0 DIN=00 DOUT=11
+[PASS] Memory read | Expected=22 Actual=22
+[POSEDGE] TIME=876000 | READ  | ADDR=1 DIN=00 DOUT=22
+[PASS] Memory read | Expected=5a Actual=5a
+[POSEDGE] TIME=886000 | READ  | ADDR=2 DIN=00 DOUT=5a
+[PASS] Memory read | Expected=9c Actual=9c
+[POSEDGE] TIME=896000 | READ  | ADDR=3 DIN=00 DOUT=9c
+[PASS] Memory read | Expected=55 Actual=55
+[POSEDGE] TIME=906000 | READ  | ADDR=4 DIN=00 DOUT=55
+[PASS] Memory read | Expected=f0 Actual=f0
+[POSEDGE] TIME=916000 | READ  | ADDR=5 DIN=00 DOUT=f0
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=926000 | READ  | ADDR=6 DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=936000 | READ  | ADDR=7 DIN=00 DOUT=00
+[PASS] Memory read | Expected=bb Actual=bb
+[POSEDGE] TIME=946000 | READ  | ADDR=8 DIN=00 DOUT=bb
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=956000 | READ  | ADDR=9 DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=966000 | READ  | ADDR=a DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=976000 | READ  | ADDR=b DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=986000 | READ  | ADDR=c DIN=00 DOUT=00
+[PASS] Memory read | Expected=00 Actual=00
+[POSEDGE] TIME=996000 | READ  | ADDR=d DIN=00 DOUT=00
+[PASS] Memory read | Expected=6e Actual=6e
+[POSEDGE] TIME=1006000 | READ  | ADDR=e DIN=00 DOUT=6e
+[PASS] Memory read | Expected=e3 Actual=e3
+
+========================================
+             TEST SUMMARY
+========================================
+Total Checks : 99
+Errors       : 0
+
+*** ALL TESTS PASSED ***
+========================================
+- testbench.sv:304: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.044 2026-01-01
+- Verilator: $finish at 1us; walltime 0.004 s; speed 246.100 us/s
+- Verilator: cpu 0.004 s on 1 threads; alloced 7 MB
+Finding VCD file...
+./sram_waveform.vcd
+[2026-12-28 06:04:51 UTC] Opening EPWave...
+Done
